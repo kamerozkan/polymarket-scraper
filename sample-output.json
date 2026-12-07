@@ -1,0 +1,173 @@
+[
+  {
+    "marketId": "2467206",
+    "question": "Will Bitcoin reach $95,000 by December 31, 2026?",
+    "slug": "will-bitcoin-reach-95000-by-december-31-2026-from-june-8",
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+    "eventId": "89502",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "eventSlug": "what-price-will-bitcoin-hit-before-2027",
+    "eventUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+    "conditionId": "0xacec7e5b90ccb1ac4c950e3aff18156d6ce1bb7b0c87c001a281279412dca784",
+    "status": "active",
+    "active": true,
+    "closed": false,
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "outcomePrices": {
+      "Yes": 0.014,
+      "No": 0.986
+    },
+    "yesProbability": 0.014,
+    "noProbability": 0.986,
+    "yesProbabilityPct": 1.4,
+    "lastTradePrice": 0.013,
+    "bestBid": 0.013,
+    "bestAsk": 0.015,
+    "spread": 0.002,
+    "oneHourPriceChange": -0.0005,
+    "oneDayPriceChange": 0.004,
+    "oneWeekPriceChange": 0.0005,
+    "oneMonthPriceChange": -0.111,
+    "volumeUsd": 1951930.16,
+    "volume24hUsd": 105637.23,
+    "volume1wkUsd": 339882.9,
+    "volume1moUsd": 778358.1,
+    "liquidityUsd": 98926.34,
+    "startDate": "2026-06-08T04:57:16.471Z",
+    "endDate": "2027-01-01T05:00:00Z",
+    "updatedAt": "2026-12-07T13:12:30.675633Z",
+    "resolutionSource": "https://www.binance.com/en/trade/BTC_USDT",
+    "tags": [
+      "Bitcoin",
+      "Yearly",
+      "Hit Price",
+      "Crypto Prices",
+      "Crypto",
+      "Earn 3.25%"
+    ],
+    "clobTokenIds": [
+      "37011650970792437921328530439273985710481032638212715110420998355785945483754",
+      "101492056351751833920629364005167338435431925816936377971961169353021340085257"
+    ],
+    "sourceQuery": "tag:crypto",
+    "scrapedAt": "2026-12-07T13:14:32.765587+00:00",
+    "description": "This market will resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) between the creation of this market through 11:59 PM ET on the last day of the year specified in the title has a final \"High\" price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No”. Price action before this market's creation will not be considered. The resolution source for this market is Binance, specifically the BTC/USDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar. Please note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market."
+  },
+  {
+    "marketId": "701486",
+    "question": "Will Bitcoin reach $200,000 by December 31, 2026?",
+    "slug": "will-bitcoin-reach-200000-by-december-31-2026-752-232-389",
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+    "eventId": "89502",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "eventSlug": "what-price-will-bitcoin-hit-before-2027",
+    "eventUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+    "conditionId": "0xac32e73aa9e0dae801d88d4f81efd2ef3fa0f04b815f3a0e74426f0762e668cd",
+    "status": "active",
+    "active": true,
+    "closed": false,
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "outcomePrices": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "yesProbability": 0.0025,
+    "noProbability": 0.9975,
+    "yesProbabilityPct": 0.25,
+    "lastTradePrice": 0.003,
+    "bestBid": 0.002,
+    "bestAsk": 0.003,
+    "spread": 0.001,
+    "oneHourPriceChange": null,
+    "oneDayPriceChange": null,
+    "oneWeekPriceChange": null,
+    "oneMonthPriceChange": -0.005,
+    "volumeUsd": 2305985.57,
+    "volume24hUsd": 2559.41,
+    "volume1wkUsd": 75307.32,
+    "volume1moUsd": 119273.8,
+    "liquidityUsd": 122166.4,
+    "startDate": "2025-11-24T19:07:20.933Z",
+    "endDate": "2027-01-01T05:00:00Z",
+    "updatedAt": "2026-12-07T13:12:30.675633Z",
+    "resolutionSource": "https://www.binance.com/en/trade/BTC_USDT",
+    "tags": [
+      "Bitcoin",
+      "Yearly",
+      "Hit Price",
+      "Crypto Prices",
+      "Crypto",
+      "Earn 3.25%"
+    ],
+    "clobTokenIds": [
+      "61368943128255287414565270336856615453000675377332178800733742873558311943412",
+      "96993471854400156408670527613150944443359272190785251193551242374636006072800"
+    ],
+    "sourceQuery": "tag:crypto",
+    "scrapedAt": "2026-12-07T13:14:32.765587+00:00",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) between November 24, 2025, 14:00 and December 31, 2026, 23:59 in the ET timezone has a final \"High\" price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\" The resolution source for this market is Binance, specifically the BTC/USDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar. Please note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market."
+  },
+  {
+    "marketId": "701487",
+    "question": "Will Bitcoin reach $190,000 by December 31, 2026?",
+    "slug": "will-bitcoin-reach-190000-by-december-31-2026-936-485-627",
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+    "eventId": "89502",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "eventSlug": "what-price-will-bitcoin-hit-before-2027",
+    "eventUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+    "conditionId": "0xe71b9d788ce662d967ff2c90749ff8b26cee290455ef6cb84f33d1393ffae115",
+    "status": "active",
+    "active": true,
+    "closed": false,
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "outcomePrices": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "yesProbability": 0.0035,
+    "noProbability": 0.9965,
+    "yesProbabilityPct": 0.35,
+    "lastTradePrice": 0.005,
+    "bestBid": 0.003,
+    "bestAsk": 0.004,
+    "spread": 0.001,
+    "oneHourPriceChange": null,
+    "oneDayPriceChange": -0.001,
+    "oneWeekPriceChange": null,
+    "oneMonthPriceChange": -0.003,
+    "volumeUsd": 939735.98,
+    "volume24hUsd": 1966.75,
+    "volume1wkUsd": 81922.68,
+    "volume1moUsd": 116009.73,
+    "liquidityUsd": 124298.63,
+    "startDate": "2025-11-24T19:07:17.436Z",
+    "endDate": "2027-01-01T05:00:00Z",
+    "updatedAt": "2026-12-07T13:12:30.675633Z",
+    "resolutionSource": "https://www.binance.com/en/trade/BTC_USDT",
+    "tags": [
+      "Bitcoin",
+      "Yearly",
+      "Hit Price",
+      "Crypto Prices",
+      "Crypto",
+      "Earn 3.25%"
+    ],
+    "clobTokenIds": [
+      "44277901818108806761236452190579702355420207259376614876965091268791774916719",
+      "53681724624810962802139651760224055124229053661988036877478790017047551358289"
+    ],
+    "sourceQuery": "tag:crypto",
+    "scrapedAt": "2026-12-07T13:14:32.765587+00:00",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) between November 24, 2025, 14:00 and December 31, 2026, 23:59 in the ET timezone has a final \"High\" price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\" The resolution source for this market is Binance, specifically the BTC/USDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar. Please note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market."
+  }
+]
